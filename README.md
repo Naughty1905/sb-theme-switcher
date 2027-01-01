@@ -232,12 +232,12 @@ Options from `main.js` are serialized to JSON, so `icon` there must be an SVG st
 
 ## Examples
 
-Runnable examples for each supported major live in [`examples/`](./examples):
+Runnable examples for each supported major live in [`examples/`](https://github.com/Naughty1905/sb-theme-switcher/tree/master/examples):
 
-- [`examples/storybook-11`](./examples/storybook-11) — 3 themes (dropdown UI), CSF Next
-- [`examples/storybook-10`](./examples/storybook-10) — 3 themes (dropdown UI)
-- [`examples/storybook-9`](./examples/storybook-9) — 2 themes (toggle UI)
-- [`examples/storybook-8`](./examples/storybook-8) — 2 themes (toggle UI)
+- [`examples/storybook-11`](https://github.com/Naughty1905/sb-theme-switcher/tree/master/examples/storybook-11) — 3 themes (dropdown UI), CSF Next
+- [`examples/storybook-10`](https://github.com/Naughty1905/sb-theme-switcher/tree/master/examples/storybook-10) — 3 themes (dropdown UI)
+- [`examples/storybook-9`](https://github.com/Naughty1905/sb-theme-switcher/tree/master/examples/storybook-9) — 2 themes (toggle UI)
+- [`examples/storybook-8`](https://github.com/Naughty1905/sb-theme-switcher/tree/master/examples/storybook-8) — 2 themes (toggle UI)
 
 ## License
 
